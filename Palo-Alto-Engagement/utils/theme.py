@@ -126,6 +126,14 @@ html, body, [data-testid="stApp"]{
 .holo-table tr.total td{color:var(--cyan); font-weight:700; border-bottom:none;}
 .holo-table .bad{color:var(--red);} .holo-table .good{color:var(--lime);}
 
+/* ---------- cross-filter UI ---------- */
+.xhint{font-size:.88rem; letter-spacing:.14em; text-transform:uppercase; color:#6F95B8; padding:.2rem 0 .1rem;}
+[class*="st-key-clear_"] button{font-family:var(--head) !important; letter-spacing:.18em; font-size:.72rem; color:#fff;
+  background:linear-gradient(100deg,rgba(255,43,214,.28),rgba(0,240,255,.2)); border:1px solid var(--magenta);
+  border-radius:999px; box-shadow:0 0 16px rgba(255,43,214,.45);}
+[class*="st-key-clear_"] button p{font-family:var(--head) !important; letter-spacing:.18em; font-size:.72rem !important; color:#fff !important;}
+[data-testid="stPills"] button, [data-testid="stPills"] [role="button"]{border-radius:999px;} 
+
 @keyframes shimmer{to{background-position:220% center}}
 @keyframes pulse{0%,100%{opacity:1; transform:scale(1)}50%{opacity:.35; transform:scale(.7)}}
 @keyframes glow{0%,100%{box-shadow:0 0 0 1px rgba(255,43,214,.07) inset,0 0 22px rgba(0,240,255,.14),0 14px 40px rgba(0,0,0,.5)}
