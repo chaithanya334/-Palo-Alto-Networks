@@ -48,8 +48,11 @@ then tests how they relate to attrition (16.1% of employees left).
 ├── sql/ SQL Server scripts (staging, star schema, views, validation)
 
 ├── powerbi/ PaloAlto_HR_Dashboard.pbix
+
 ├── streamlit_app/ app.py, utils/, views/, data/
+
 ├── docs/ research paper + screenshots
+
 └── README.md
 
 
