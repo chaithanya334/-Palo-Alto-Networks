@@ -42,6 +42,8 @@ then tests how they relate to attrition (16.1% of employees left).
 3. **Role & Career Stage:** role, level, tenure and stagnation analysis
 4. **Manager Action Panel:** engagement threshold slider, alert list, priority employees
 
+- **Live App:** [Open the Streamlit dashboard](https://avttn3hcz4r7wvhvebkhze.streamlit.app/)
+
 ## Repository structure
 ├── notebooks/ Colab notebook (cleaning, features, EDA)
 
